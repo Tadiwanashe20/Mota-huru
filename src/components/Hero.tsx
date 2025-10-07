@@ -49,7 +49,7 @@ export const Hero = () => {
               <div className="text-sm text-muted-foreground mt-1">Brands</div>
             </div>
             <div className="text-center p-4 glass-effect rounded-lg">
-              <div className="text-3xl font-bold text-gradient">15K+</div>
+              <div className="text-3xl font-bold text-gradient">0</div>
               <div className="text-sm text-muted-foreground mt-1">Happy Clients</div>
             </div>
           </div>

@@ -14,7 +14,7 @@ export const Header = () => {
             <div className="p-2 rounded-lg bg-gradient-to-r from-primary to-primary-glow">
               <Car className="w-6 h-6 text-white" />
             </div>
-            <span className="text-2xl font-bold text-gradient">Elite Motors</span>
+            <span className="text-2xl font-bold text-gradient">Mota Huru</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
@@ -33,9 +33,9 @@ export const Header = () => {
           </div>
 
           <div className="hidden md:flex items-center gap-4">
-            <a href="tel:+1234567890" className="flex items-center gap-2 text-foreground hover:text-primary transition-colors">
+            <a href="tel:+263712345678" className="flex items-center gap-2 text-foreground hover:text-primary transition-colors">
               <Phone className="w-4 h-4" />
-              <span className="font-medium">(123) 456-7890</span>
+              <span className="font-medium">+263 71 234 5678</span>
             </a>
             <Button className="btn-primary">
               Book Test Drive
