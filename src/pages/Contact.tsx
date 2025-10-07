@@ -69,7 +69,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Address</h3>
-                      <p className="text-muted-foreground">123 Auto Boulevard<br />Car City, CC 12345</p>
+                      <p className="text-muted-foreground">45 Samora Machel Avenue<br />Harare, Zimbabwe</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
@@ -78,7 +78,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Phone</h3>
-                      <p className="text-muted-foreground">(123) 456-7890</p>
+                      <p className="text-muted-foreground">+263 71 234 5678</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
@@ -87,7 +87,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Email</h3>
-                      <p className="text-muted-foreground">info@elitemotors.com</p>
+                      <p className="text-muted-foreground">info@motahuru.co.zw</p>
                     </div>
                   </div>
                 </div>

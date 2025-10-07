@@ -11,7 +11,7 @@ export const Footer = () => {
               <div className="p-2 rounded-lg bg-gradient-to-r from-primary to-primary-glow">
                 <Car className="w-5 h-5 text-white" />
               </div>
-              <span className="text-xl font-bold text-gradient">Elite Motors</span>
+              <span className="text-xl font-bold text-gradient">Mota Huru</span>
             </div>
             <p className="text-muted-foreground mb-4">
               Your trusted partner in finding the perfect vehicle. Premium cars, professional service.
@@ -70,22 +70,22 @@ export const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-muted-foreground">
                 <MapPin className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                <span>123 Auto Boulevard, Car City, CC 12345</span>
+                <span>45 Samora Machel Avenue, Harare, Zimbabwe</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
-                <span>(123) 456-7890</span>
+                <span>+263 71 234 5678</span>
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0" />
-                <span>info@elitemotors.com</span>
+                <span>info@motahuru.co.zw</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 border-t border-border/50 text-center text-muted-foreground">
-          <p>&copy; 2024 Elite Motors. All rights reserved.</p>
+          <p>&copy; 2024 Mota Huru. All rights reserved.</p>
         </div>
       </div>
     </footer>
